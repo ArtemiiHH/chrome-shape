@@ -13,7 +13,7 @@ const schema = () => ({
     secondaryFrequency: range('secondaryFrequency','Secondary frequency',1,3.8,0.01),
     warp: range('warp','Domain warp',0,1.2,0.01),
     folds: range('folds','Fold intensity',0,0.8,0.01),
-    resolution: { value: deviceResolution(), options: [96,128,192,256], label: 'Resolution' },
+    resolution: { value: deviceResolution(), options: [64,96,128,192], label: 'Resolution' },
   },{collapsed:true}),
   Material: folder({
     roughness: range('roughness','Roughness',0.02,0.6,0.01),
@@ -33,8 +33,6 @@ const schema = () => ({
     ascii: { value: d.ascii, label: 'ASCII overlay' },
     cameraDistance: range('cameraDistance','Camera distance',6,16,0.1),
     background: { value:d.background, label:'Background' },
-    rippleStrength: range('rippleStrength','Ripple height',0,0.1,0.001),
-    pointerStrength: range('pointerStrength','Pointer strength',0,0.3,0.01),
   },{collapsed:true}),
 })
 

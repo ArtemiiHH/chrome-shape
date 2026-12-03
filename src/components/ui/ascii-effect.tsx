@@ -85,7 +85,7 @@ export function AsciiEffect({
   contrast = 1.1,
   threshold = 0.06,
   posterize = 32,
-  dither = "floyd-steinberg",
+  dither = "none",
   ditherStrength = 0.8,
   flowSpeed = 0.22,
   flowDirection = 0,

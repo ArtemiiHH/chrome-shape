@@ -2,5 +2,6 @@
 html, body, #root, main { width: 100%; height: 100%; margin: 0; }
 body { background: #050505; color: silver; font-family: system-ui, sans-serif; }
 
-main { display: flow-root; }
-.sculpture-frame { height: 190vw; margin-top: calc(100svh - 81vw); overflow: hidden; border-radius: 1rem; }
+html, body, #root, main { overflow: hidden; }
+main { position: relative; }
+.sculpture-frame { position: absolute; left: 0; width: 100vw; top: calc(100svh - 58vw); height: 190vw; overflow: hidden; border-radius: 1rem; }

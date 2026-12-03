@@ -9,7 +9,7 @@ export function AsciiFrame({ liveFrame }) {
     const now = performance.now()
     if (frameloop === 'demand' || now >= nextUpdate.current) {
       liveFrame.current?.(gl.domElement, now)
-      nextUpdate.current = now + 1000 / 24
+      nextUpdate.current = now + 1000 / 18
     }
   }, 1)
   return null

@@ -68,7 +68,7 @@ The scene and orb defaults live in `src/config/orbConfig.js`. Pass overrides as 
 | Geometry | `size`, `deformation`, `primaryFrequency`, `secondaryAmplitude`, `secondaryFrequency`, `warp`, `folds`, `resolution` | Radius, height and scale of the lobes, twist, groove depth and longitudinal segment count |
 | Material | `color`, `roughness`, `metalness`, `environmentIntensity`, `clearcoat`, `clearcoatRoughness` | Physical surface and reflection response |
 | Motion | `morphSpeed`, `rotationSpeed`, `breathingSpeed`, `breathingIntensity`, `floatAmplitude` | Field evolution, rotation in radians per second, breathing in cycles per second, fractional radial change and vertical travel |
-| Input | `interactive`, `pointerStrength`, `rippleStrength` | Damped tilt for fine pointers and surface ripples on hover or touch |
+| Input | `interactive` | Cursor response in the ASCII layer |
 | Scene | `cameraDistance`, `fov`, `exposure`, `background`, `transparent`, `maxDpr` | Framing, tone mapping, canvas background and pixel density |
 
 ## Rendering

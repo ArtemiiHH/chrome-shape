@@ -46,7 +46,7 @@ export function ChromeScene({ children, className = '', ...props }) {
     style={{ backgroundColor: c.transparent ? 'transparent' : c.background }}
     role="img" aria-label="Liquid chrome sculpture with flowing reflective folds">
     <Canvas className={c.ascii ? 'chrome-ascii-source' : undefined} frameloop={!active ? 'never' : reduced ? 'demand' : 'always'}
-      dpr={[1,c.maxDpr]} gl={{ alpha: true, antialias: true, toneMapping: ACESFilmicToneMapping,
+      dpr={[1,Math.min(c.maxDpr, 1.25)]} gl={{ alpha: true, antialias: true, toneMapping: ACESFilmicToneMapping,
         outputColorSpace: SRGBColorSpace }} fallback={<span>WebGL 2 is required to display the sculpture.</span>}>
       <View config={c} />
       <StudioEnvironment />
@@ -54,9 +54,9 @@ export function ChromeScene({ children, className = '', ...props }) {
       {c.ascii && <AsciiFrame liveFrame={liveFrame} />}
     </Canvas>
     {c.ascii && <AsciiEffect className="chrome-ascii" aria-hidden="true" liveFrame={liveFrame}
-      fontSize={5.5} edgeFade={66} fontWeight={600} brightnessBoost={1.08} colors={chromeGlyphColors}
+      fontSize={8} edgeFade={66} fontWeight={600} brightnessBoost={1.08} colors={chromeGlyphColors}
       variant="flow" flowSpeed={0.22} flowStrength={12}
-      mouseRadius={150} mouseStrength={c.interactive ? 22 : 0} pointerTarget={host}
+      mouseRadius={150} mouseStrength={22} pointerTarget={host}
       backgroundColor={c.transparent ? "transparent" : c.background === orbConfig.background ? undefined : c.background} />}
   </div>
 }

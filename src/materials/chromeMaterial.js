@@ -1,13 +1,12 @@
-import { MeshPhysicalMaterial, Vector4 } from 'three'
+import { MeshPhysicalMaterial } from 'three'
 import { deformationGLSL } from '../shaders/deformation.glsl'
 
 export function chromeMaterial() {
   const material = new MeshPhysicalMaterial()
   const uniforms = Object.fromEntries(
-    ['uTime','uElapsed','uRippleStrength','uAmplitude','uFrequency','uSecondary','uDetail','uWarp','uFold']
+    ['uTime','uAmplitude','uFrequency','uSecondary','uDetail','uWarp','uFold']
       .map(name => [name, { value: 0 }])
   )
-  uniforms.uRipples = { value: Array.from({ length: 4 }, () => new Vector4(0,0,1,-10)) }
   material.userData.deformation = uniforms
   material.onBeforeCompile = shader => {
     Object.assign(shader.uniforms, uniforms)
