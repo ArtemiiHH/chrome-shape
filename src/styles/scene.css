@@ -1,0 +1,13 @@
+.chrome-scene { position: relative; width: 100%; height: 100%; overflow: hidden; }
+.chrome-scene canvas { display: block; }
+
+.chrome-ascii {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  color: #fff;
+  opacity: 0.65;
+  mix-blend-mode: difference;
+}
