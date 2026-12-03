@@ -48,5 +48,5 @@ export default function ControlPanel({ visible, onToggle }) {
     window.addEventListener('keydown', keydown)
     return () => window.removeEventListener('keydown', keydown)
   }, [onToggle])
-  return <><ChromeScene {...values} /><Leva hidden={!visible} titleBar={{ title:'Chrome studio' }} /></>
+  return <><ChromeScene frameByHeight {...values} /><Leva hidden={!visible} titleBar={{ title:'Chrome studio' }} /></>
 }

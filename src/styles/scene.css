@@ -1,13 +1,16 @@
 .chrome-scene { position: relative; width: 100%; height: 100%; overflow: hidden; }
 .chrome-scene canvas { display: block; }
 
+/* Match the ASCII cover scale so canvas hit tests follow the displayed sculpture. */
+.chrome-scene[data-transparent] .chrome-ascii-source { opacity: 0.14; }
+.chrome-ascii-source canvas { transform: scale(1.15); }
+.chrome-ascii-source > div { overflow: visible !important; }
+
 .chrome-ascii {
   position: absolute;
   inset: 0;
   overflow: hidden;
+  opacity: 0.86;
   pointer-events: none;
   user-select: none;
-  color: #fff;
-  opacity: 0.65;
-  mix-blend-mode: difference;
 }

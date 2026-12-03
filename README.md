@@ -57,7 +57,7 @@ export function Subject() {
 }
 ```
 
-The scene layers a monochrome character grid over the moving chrome using the Three.js `AsciiEffect` addon. Its glyphs sample the rendered reflections up to 24 times per second. Toggle **ASCII overlay** in the Scene controls or pass `ascii={false}` to `ChromeScene` for plain chrome.
+The scene renders the moving chrome as a fine monochrome ASCII layer with the chrome visible underneath using the `@componentry/ascii-effect` shadcn registry component, adapted to sample the live WebGL canvas. Its glyphs sample the rendered reflections up to 24 times per second. Toggle **ASCII overlay** in the Scene controls or pass `ascii={false}` to `ChromeScene` for plain chrome.
 
 ## Configuration
 

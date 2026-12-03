@@ -6,7 +6,7 @@ export const orbConfig = {
   environmentIntensity: 1.5, clearcoat: 0.2, clearcoatRoughness: 0.08,
   exposure: 1, morphSpeed: 0.85, breathingSpeed: 0.2,
   breathingIntensity: 0.04, rotationSpeed: 0.16, floatAmplitude: 0.028,
-  cameraDistance: 8.5, fov: 28, background: '#050505', transparent: false, ascii: true,
+  cameraDistance: 7.5, fov: 28, background: '#050505', transparent: false, ascii: true,
   rippleStrength: 0.055, pointerStrength: 0.13, interactive: true, maxDpr: 1.75,
 }
 
